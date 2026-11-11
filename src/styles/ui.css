@@ -682,6 +682,29 @@ html.is-light {
   font-size: 11px;
   letter-spacing: 0.22em;
 }
+.final .credit {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 36px 0 0;
+  max-width: 34rem;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  color: var(--ink);
+  text-shadow: 0 0 2px var(--paper), 0 0 8px var(--paper), 0 0 14px var(--paper);
+}
+.final .credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--ink-faint);
+  text-underline-offset: 3px;
+  padding: 4px 0;
+}
+.final .credit a:hover {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
 .final a.button:hover {
   background: var(--ink);
   color: var(--paper);

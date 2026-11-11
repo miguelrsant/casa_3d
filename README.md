@@ -83,6 +83,10 @@ As paredes são derivadas automaticamente das bordas dos ambientes. Para mudar a
 - **Vegetação com LOD:** as plantas são agrupadas por região. Os lotes fora da câmera ou da sombra são descartados, e os que estão a mais de ~38 m usam uma versão com menos folhas (maiores).
 - **Carregamento:** as texturas são geradas uma por quadro, e todos os shaders do percurso são compilados antes de o site abrir (sem travadas no meio do scroll).
 
+## SEO, agentes de IA e crédito
+
+Metadados, JSON-LD, o texto do percurso sem JavaScript, as páginas Sobre, Contato e Privacidade, a 404 e o site em Markdown para agentes de IA são gerados no build por `seo/` (com `middleware.js` e `vercel.json`). O fim do percurso leva o crédito de quem desenvolveu o site, com o site, o Instagram e o repositório (`src/content/brand.ts`). Detalhes em `seo/README.md`.
+
 ## Publicar (Vercel)
 
 É um site estático: `npm run build` gera `dist/`. Na Vercel, importe o repositório com o preset **Vite** (build `npm run build`, saída `dist`).

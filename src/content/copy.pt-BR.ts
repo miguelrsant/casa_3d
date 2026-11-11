@@ -2,7 +2,7 @@
 
 export const copy = {
   meta: {
-    title: 'Casa Brisa — miguelrsant',
+    title: 'Casa Brisa · Uma planta baixa que vira casa 3D',
     description:
       'Uma planta baixa que vira casa 3D conforme você rola a página. Casa Brisa, um projeto miguelrsant.',
   },
@@ -69,6 +69,9 @@ export const copy = {
     title: ['TODA CASA', 'COMEÇA COMO', 'UMA PLANTA.'],
     body: 'A sua também. Vamos desenhar juntos?', // PLACEHOLDER
     button: 'INICIAR UM PROJETO',
+    credit: 'SITE DESENVOLVIDO POR',
+    creditRepo: 'CÓDIGO NO GITHUB',
+    creditAbout: 'SOBRE',
   },
 
   noWebgl:

@@ -124,6 +124,15 @@ export function buildUI(): UIRefs {
     h('h2', { class: 'hero__title' }, copy.cta.title[0], h('br'), copy.cta.title[1], h('br'), h('em', {}, copy.cta.title[2])),
     h('p', { class: 'hero__body' }, copy.cta.body),
     externalLink(brand.ctaUrl, { class: 'button' }, copy.cta.button),
+    h(
+      'p',
+      { class: 'credit' },
+      h('span', {}, copy.cta.credit, ' ', externalLink(brand.url, {}, brand.author.toUpperCase())),
+      externalLink(brand.url, {}, brand.site.toUpperCase()),
+      externalLink(brand.instagram, {}, `INSTAGRAM ${brand.instagramHandle.toUpperCase()}`),
+      externalLink(brand.repo, {}, copy.cta.creditRepo),
+      h('a', { href: '/sobre' }, copy.cta.creditAbout),
+    ),
   );
   const final = h('div', { class: 'final' }, finalCol);
   const aerial = h('div', { class: 'aerial', 'aria-hidden': 'true' });
