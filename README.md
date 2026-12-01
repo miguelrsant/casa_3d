@@ -96,6 +96,11 @@ Metadados, JSON-LD, o texto do percurso sem JavaScript, as páginas Sobre, Conta
 - **GPUs antigas com driver nouveau** (por exemplo, GeForce GTX 550 Ti no Linux): o driver trava a GPU de forma intermitente e roda a ~10 fps, mesmo sem pós-processamento. Nos testes, a queda veio da pressão de memória e de banda: a 1280×760 caía ~70% das vezes, e com ~0,6 Mpx renderizados não caiu nenhuma vez. Por isso, no nouveau o site usa um orçamento de pixels menor (a imagem é ampliada na tela). Se o contexto cair mesmo assim, a página recarrega sozinha até 2 vezes, voltando ao mesmo ponto do percurso. Depois disso, mostra a planta estática com o botão "Tentar o 3D de novo". Testes repetidos de queda podem travar o driver no kernel; aí só reiniciando o PC. O site detecta isso, começa no nível de qualidade baixo e, se o contexto WebGL cair, mostra a planta estática (`public/fallback/planta.png`). Para regenerar essa imagem: `node tests/e2e/fallback.mjs` com o `npm run dev` rodando.
 - O bundle JS tem ~430 KB gzip (three.js + pós-processamento + texto 3D).
 
+
+## Licença
+
+O código original deste projeto está disponível sob a [licença MIT](LICENSE). Marcas, fontes e outros recursos de terceiros seguem seus termos próprios.
+
 ---
 
 <div align="center">
